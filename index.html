@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>じゃんけん</title>
+</head>
+<body>
+<main>
+  <h1>じゃんけん</h1>
+  <p class="lead">出す手を選んでください。</p>
+
+  <div class="buttons">
+    <button type="button" class="hand" data-hand="0">グー</button>
+    <button type="button" class="hand" data-hand="1">チョキ</button>
+    <button type="button" class="hand" data-hand="2">パー</button>
+  </div>
+
+  <section class="result" aria-live="polite">
+    <div class="hands">
+      <div><div class="label">あなた</div><div class="value" id="playerHand">-</div></div>
+      <div><div class="label">相手</div><div class="value" id="cpuHand">-</div></div>
+    </div>
+    <p id="outcome">-</p>
+  </section>
+
+  <div class="score">
+    <div>勝ち<b id="winCount">0</b></div>
+    <div>負け<b id="loseCount">0</b></div>
+    <div>あいこ<b id="drawCount">0</b></div>
+  </div>
+  <button type="button" id="reset">戦績をリセット</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
